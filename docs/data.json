@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28 12:08 KST",
+  "updated": "2026-11-29 10:54 KST",
   "week": "W48",
   "sox": {
     "close": 9186.71,
@@ -32,10 +32,10 @@
     },
     "KRW=X": {
       "name": "달러/원 환율",
-      "close": 1343.53,
-      "change_pct": 0.04,
-      "ret_1w": 0.7,
-      "ret_1m": 1.4
+      "close": 1333.9,
+      "change_pct": -0.72,
+      "ret_1w": -0.8,
+      "ret_1m": 0.7
     }
   },
   "outlook": "매수 우호적",
