@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12 19:53 KST",
+  "updated": "2026-12-13 17:59 KST",
   "week": "W50",
   "sox": {
     "close": 9167.84,
@@ -14,7 +14,7 @@
       "close": 26322.5,
       "change_pct": 1.18,
       "ret_1w": -2.3,
-      "ret_1m": -7.3
+      "ret_1m": -6.1
     },
     "KORU": {
       "name": "KORU ETF",
@@ -137,8 +137,8 @@
       "group": "소부장",
       "ret_1w": -9.9,
       "ret_1m": -16.9,
-      "frgn": 24.8,
-      "inst": -32.6,
+      "frgn": 0.0,
+      "inst": 0.0,
       "both": false
     },
     {
@@ -146,8 +146,8 @@
       "group": "소부장",
       "ret_1w": -13.4,
       "ret_1m": -19.7,
-      "frgn": -55.1,
-      "inst": 28.1,
+      "frgn": 0.0,
+      "inst": 0.0,
       "both": false
     },
     {
