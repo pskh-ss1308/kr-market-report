@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-13 17:59 KST",
-  "week": "W50",
+  "updated": "2026-12-14 18:23 KST",
+  "week": "W51",
   "sox": {
     "close": 9167.84,
     "change_pct": 4.24,
@@ -11,10 +11,10 @@
   "predictors": {
     "NQ=F": {
       "name": "나스닥 선물",
-      "close": 26322.5,
-      "change_pct": 1.18,
-      "ret_1w": -2.3,
-      "ret_1m": -6.1
+      "close": 26445.5,
+      "change_pct": 0.47,
+      "ret_1w": -0.2,
+      "ret_1m": -3.1
     },
     "KORU": {
       "name": "KORU ETF",
@@ -32,10 +32,10 @@
     },
     "KRW=X": {
       "name": "달러/원 환율",
-      "close": 1323.7,
-      "change_pct": -0.17,
-      "ret_1w": 0.6,
-      "ret_1m": -1.4
+      "close": 1326.14,
+      "change_pct": 0.02,
+      "ret_1w": 0.8,
+      "ret_1m": -0.5
     }
   },
   "outlook": "중립 — 종목별 판단",
@@ -63,119 +63,119 @@
     {
       "name": "삼성전자",
       "group": "대형주",
-      "ret_1w": -6.8,
-      "ret_1m": -14.6,
-      "frgn": -9095.0,
-      "inst": -2050.1,
+      "ret_1w": -5.4,
+      "ret_1m": -10.8,
+      "frgn": -9543.2,
+      "inst": 3555.6,
       "both": false
     },
     {
       "name": "SK하이닉스",
       "group": "대형주",
-      "ret_1w": -7.0,
-      "ret_1m": -7.0,
-      "frgn": -9594.2,
-      "inst": -2408.9,
+      "ret_1w": -3.5,
+      "ret_1m": 8.4,
+      "frgn": 997.0,
+      "inst": -3332.7,
       "both": false
     },
     {
       "name": "현대차",
       "group": "대형주",
-      "ret_1w": 0.7,
-      "ret_1m": 0.6,
-      "frgn": -570.0,
-      "inst": 616.4,
+      "ret_1w": 1.1,
+      "ret_1m": 3.1,
+      "frgn": -208.3,
+      "inst": 116.7,
       "both": false
     },
     {
       "name": "LG화학",
       "group": "대형주",
-      "ret_1w": 11.3,
-      "ret_1m": 0.2,
-      "frgn": -71.8,
-      "inst": 44.9,
+      "ret_1w": 16.2,
+      "ret_1m": 15.2,
+      "frgn": -193.0,
+      "inst": 219.6,
       "both": false
     },
     {
       "name": "NAVER",
       "group": "대형주",
-      "ret_1w": -2.0,
-      "ret_1m": -18.2,
-      "frgn": -366.8,
-      "inst": 227.2,
+      "ret_1w": -1.1,
+      "ret_1m": -7.7,
+      "frgn": -124.9,
+      "inst": 9.8,
       "both": false
     },
     {
       "name": "한미반도체",
       "group": "소부장",
-      "ret_1w": -6.0,
-      "ret_1m": -13.6,
-      "frgn": -365.4,
-      "inst": -15.8,
-      "both": false
+      "ret_1w": -1.6,
+      "ret_1m": -2.8,
+      "frgn": 140.6,
+      "inst": 122.8,
+      "both": true
     },
     {
       "name": "원익IPS",
       "group": "소부장",
       "ret_1w": -6.0,
-      "ret_1m": -15.1,
-      "frgn": -138.3,
-      "inst": 120.3,
+      "ret_1m": -3.4,
+      "frgn": -30.0,
+      "inst": -37.8,
       "both": false
     },
     {
       "name": "주성엔지니어링",
       "group": "소부장",
-      "ret_1w": -11.3,
-      "ret_1m": -23.2,
-      "frgn": -374.1,
-      "inst": -181.4,
-      "both": false
+      "ret_1w": -2.4,
+      "ret_1m": -6.6,
+      "frgn": 95.9,
+      "inst": 35.6,
+      "both": true
     },
     {
       "name": "피에스케이",
       "group": "소부장",
       "ret_1w": -9.9,
-      "ret_1m": -16.9,
-      "frgn": 0.0,
-      "inst": 0.0,
+      "ret_1m": -7.1,
+      "frgn": 13.2,
+      "inst": -4.5,
       "both": false
     },
     {
       "name": "피에스케이홀딩스",
       "group": "소부장",
-      "ret_1w": -13.4,
-      "ret_1m": -19.7,
-      "frgn": 0.0,
-      "inst": 0.0,
+      "ret_1w": -7.4,
+      "ret_1m": -7.7,
+      "frgn": 68.1,
+      "inst": -114.0,
       "both": false
     },
     {
       "name": "리노공업",
       "group": "소부장",
-      "ret_1w": -3.6,
-      "ret_1m": -3.3,
-      "frgn": 24.1,
-      "inst": -82.5,
+      "ret_1w": -0.6,
+      "ret_1m": 6.1,
+      "frgn": 39.5,
+      "inst": -9.4,
       "both": false
     },
     {
       "name": "유진테크",
       "group": "소부장",
-      "ret_1w": -9.0,
-      "ret_1m": -12.2,
-      "frgn": 213.5,
-      "inst": -227.3,
+      "ret_1w": -2.5,
+      "ret_1m": 9.5,
+      "frgn": 12.3,
+      "inst": -2.8,
       "both": false
     },
     {
       "name": "하나마이크론",
       "group": "소부장",
-      "ret_1w": -9.7,
-      "ret_1m": -29.1,
-      "frgn": 249.4,
-      "inst": -346.2,
-      "both": false
+      "ret_1w": -2.4,
+      "ret_1m": -7.4,
+      "frgn": 11.0,
+      "inst": 12.3,
+      "both": true
     }
   ]
 }
