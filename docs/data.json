@@ -1,21 +1,14 @@
 {
-  "updated": "2026-12-30 10:47 KST",
+  "updated": "2026-12-31 10:31 KST",
   "week": "W53",
   "sox": {
-    "close": 9634.8,
-    "change_pct": -1.94,
-    "ret_1w": -4.8,
-    "ret_1m": 2.1,
+    "close": 9491.35,
+    "change_pct": -1.49,
+    "ret_1w": -1.8,
+    "ret_1m": 0.6,
     "signal": "약세"
   },
   "predictors": {
-    "NQ=F": {
-      "name": "나스닥 선물",
-      "close": 28072.75,
-      "change_pct": -0.4,
-      "ret_1w": -0.4,
-      "ret_1m": 3.6
-    },
     "KORU": {
       "name": "KORU ETF",
       "close": NaN,
@@ -25,17 +18,17 @@
     },
     "^SOX": {
       "name": "SOX 반도체지수",
-      "close": 9634.8,
-      "change_pct": -1.94,
-      "ret_1w": -4.8,
-      "ret_1m": 2.1
+      "close": 9491.35,
+      "change_pct": -1.49,
+      "ret_1w": -1.8,
+      "ret_1m": 0.6
     },
     "KRW=X": {
       "name": "달러/원 환율",
-      "close": 1336.41,
-      "change_pct": -0.05,
-      "ret_1w": 0.4,
-      "ret_1m": 0.4
+      "close": 1331.77,
+      "change_pct": 0.09,
+      "ret_1w": -0.3,
+      "ret_1m": 0.0
     }
   },
   "outlook": "관망 권장",
@@ -46,7 +39,7 @@
       "change_pct": NaN,
       "ret_1w": NaN,
       "ret_1m": NaN,
-      "volume_ratio": 0.8,
+      "volume_ratio": 1.0,
       "near_52w_high": false
     },
     {
@@ -55,7 +48,7 @@
       "change_pct": NaN,
       "ret_1w": NaN,
       "ret_1m": NaN,
-      "volume_ratio": 0.8,
+      "volume_ratio": 1.2,
       "near_52w_high": false
     }
   ],
@@ -63,118 +56,118 @@
     {
       "name": "삼성전자",
       "group": "대형주",
-      "ret_1w": -1.8,
-      "ret_1m": -8.3,
-      "frgn": 0.0,
-      "inst": 0.0,
+      "ret_1w": -1.6,
+      "ret_1m": -8.1,
+      "frgn": -2798.3,
+      "inst": -4331.0,
       "both": false
     },
     {
       "name": "SK하이닉스",
       "group": "대형주",
-      "ret_1w": -5.8,
-      "ret_1m": -9.9,
-      "frgn": 0.0,
-      "inst": 0.0,
+      "ret_1w": -4.9,
+      "ret_1m": -9.1,
+      "frgn": 53.9,
+      "inst": -4400.6,
       "both": false
     },
     {
       "name": "현대차",
       "group": "대형주",
-      "ret_1w": 0.3,
-      "ret_1m": 12.4,
-      "frgn": 0.0,
-      "inst": 0.0,
+      "ret_1w": 0.5,
+      "ret_1m": 12.6,
+      "frgn": -238.4,
+      "inst": 250.7,
       "both": false
     },
     {
       "name": "LG화학",
       "group": "대형주",
-      "ret_1w": 9.9,
-      "ret_1m": 31.1,
-      "frgn": 0.0,
-      "inst": 0.0,
-      "both": false
+      "ret_1w": 8.1,
+      "ret_1m": 28.9,
+      "frgn": 15.2,
+      "inst": 150.2,
+      "both": true
     },
     {
       "name": "NAVER",
       "group": "대형주",
-      "ret_1w": 1.9,
-      "ret_1m": -3.3,
-      "frgn": 0.0,
-      "inst": 0.0,
+      "ret_1w": -0.4,
+      "ret_1m": -5.5,
+      "frgn": -25.7,
+      "inst": -127.6,
       "both": false
     },
     {
       "name": "한미반도체",
       "group": "소부장",
-      "ret_1w": -4.0,
-      "ret_1m": -3.9,
-      "frgn": 0.0,
-      "inst": 0.0,
+      "ret_1w": -3.6,
+      "ret_1m": -3.5,
+      "frgn": 11.9,
+      "inst": -23.9,
       "both": false
     },
     {
       "name": "원익IPS",
       "group": "소부장",
-      "ret_1w": -9.6,
-      "ret_1m": -5.4,
-      "frgn": 0.0,
-      "inst": 0.0,
+      "ret_1w": -3.5,
+      "ret_1m": -6.0,
+      "frgn": 23.6,
+      "inst": -35.8,
       "both": false
     },
     {
       "name": "주성엔지니어링",
       "group": "소부장",
-      "ret_1w": -3.9,
-      "ret_1m": -17.3,
-      "frgn": 0.0,
-      "inst": 0.0,
-      "both": false
+      "ret_1w": -1.0,
+      "ret_1m": -14.8,
+      "frgn": 25.7,
+      "inst": 26.2,
+      "both": true
     },
     {
       "name": "피에스케이",
       "group": "소부장",
-      "ret_1w": -13.8,
-      "ret_1m": -4.8,
-      "frgn": 0.0,
-      "inst": 0.0,
+      "ret_1w": -7.5,
+      "ret_1m": -6.5,
+      "frgn": 22.4,
+      "inst": -37.0,
       "both": false
     },
     {
       "name": "피에스케이홀딩스",
       "group": "소부장",
-      "ret_1w": -4.4,
-      "ret_1m": -0.5,
-      "frgn": 0.0,
-      "inst": 0.0,
+      "ret_1w": -1.4,
+      "ret_1m": 2.6,
+      "frgn": -42.4,
+      "inst": 35.9,
       "both": false
     },
     {
       "name": "리노공업",
       "group": "소부장",
-      "ret_1w": -0.2,
-      "ret_1m": -1.9,
-      "frgn": 0.0,
-      "inst": 0.0,
-      "both": false
+      "ret_1w": 1.1,
+      "ret_1m": -0.6,
+      "frgn": 14.0,
+      "inst": 17.8,
+      "both": true
     },
     {
       "name": "유진테크",
       "group": "소부장",
-      "ret_1w": -9.3,
-      "ret_1m": -15.7,
-      "frgn": 0.0,
-      "inst": 0.0,
+      "ret_1w": -7.3,
+      "ret_1m": -13.8,
+      "frgn": 12.4,
+      "inst": -9.6,
       "both": false
     },
     {
       "name": "하나마이크론",
       "group": "소부장",
-      "ret_1w": -3.6,
-      "ret_1m": -9.1,
-      "frgn": 0.0,
-      "inst": 0.0,
+      "ret_1w": -2.4,
+      "ret_1m": -7.9,
+      "frgn": 9.2,
+      "inst": -2.8,
       "both": false
     }
   ]
