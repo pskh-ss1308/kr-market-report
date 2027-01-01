@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-31 10:31 KST",
+  "updated": "2027-01-01 10:48 KST",
   "week": "W53",
   "sox": {
-    "close": 9491.35,
-    "change_pct": -1.49,
-    "ret_1w": -1.8,
-    "ret_1m": 0.6,
+    "close": 9339.92,
+    "change_pct": -1.6,
+    "ret_1w": -5.0,
+    "ret_1m": -5.5,
     "signal": "약세"
   },
   "predictors": {
@@ -18,17 +18,17 @@
     },
     "^SOX": {
       "name": "SOX 반도체지수",
-      "close": 9491.35,
-      "change_pct": -1.49,
-      "ret_1w": -1.8,
-      "ret_1m": 0.6
+      "close": 9339.92,
+      "change_pct": -1.6,
+      "ret_1w": -5.0,
+      "ret_1m": -5.5
     },
     "KRW=X": {
       "name": "달러/원 환율",
-      "close": 1331.77,
-      "change_pct": 0.09,
-      "ret_1w": -0.3,
-      "ret_1m": 0.0
+      "close": 1333.61,
+      "change_pct": 0.23,
+      "ret_1w": -0.2,
+      "ret_1m": 0.7
     }
   },
   "outlook": "관망 권장",
