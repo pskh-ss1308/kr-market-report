@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01 10:48 KST",
+  "updated": "2027-01-02 10:50 KST",
   "week": "W53",
   "sox": {
     "close": 9339.92,
@@ -11,10 +11,10 @@
   "predictors": {
     "KORU": {
       "name": "KORU ETF",
-      "close": NaN,
-      "change_pct": NaN,
-      "ret_1w": NaN,
-      "ret_1m": NaN
+      "close": 5.72,
+      "change_pct": -1.38,
+      "ret_1w": -9.9,
+      "ret_1m": -23.1
     },
     "^SOX": {
       "name": "SOX 반도체지수",
@@ -35,21 +35,21 @@
   "us_stocks": [
     {
       "ticker": "NVDA",
-      "close": NaN,
-      "change_pct": NaN,
-      "ret_1w": NaN,
-      "ret_1m": NaN,
+      "close": 134.85,
+      "change_pct": -1.33,
+      "ret_1w": -4.2,
+      "ret_1m": -13.8,
       "volume_ratio": 1.0,
       "near_52w_high": false
     },
     {
       "ticker": "AMZN",
-      "close": NaN,
-      "change_pct": NaN,
-      "ret_1w": NaN,
-      "ret_1m": NaN,
+      "close": 270.02,
+      "change_pct": -0.67,
+      "ret_1w": -1.2,
+      "ret_1m": 2.9,
       "volume_ratio": 1.2,
-      "near_52w_high": false
+      "near_52w_high": true
     }
   ],
   "kr_stocks": [
